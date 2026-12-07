@@ -1,6 +1,8 @@
 # stripe-fraud-detection
 where does the fraud loss sit, which patterns can be trusted going forward, and what rule gives the best trade-off between fraud stopped and genuine spend declined?
 
+Data- https://drive.google.com/drive/folders/1vu_vLg6c2RErSdNBp6gndZu_vODigYWQ?usp=sharing
+
 # What problem does this solve?
 Fraud costs about $1.13M in six months of card data, hidden among 556,000 transactions
 that the Risk team cannot review one by one. This report finds the few patterns that
